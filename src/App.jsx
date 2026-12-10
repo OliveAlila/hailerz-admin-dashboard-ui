@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import React, { useState } from 'react';
 
 // Static sample data keeps this project focused on UI replication.
 const navigation = [
@@ -57,7 +57,7 @@ function WelcomeCard() {
       <h1>Welcome back, Administrator</h1>
       <p>Nothing is waiting on you right now. Approvals, payouts and the shop are all clear.</p>
     </div>
-    <div className="welcome-actions"><button className="outline-button">Creators</button><button className="outline-button">Payouts</button></div>
+    <div className="welcome-actions"><button className="outline-button" type="button">Creators</button><button className="outline-button" type="button">Payouts</button></div>
   </section>;
 }
 function AttentionCard() {
