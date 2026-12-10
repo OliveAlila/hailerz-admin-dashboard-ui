@@ -1,69 +1,42 @@
 # Hailerz Admin Dashboard UI
 
-A beginner-friendly React recreation of the Hailerz admin dashboard reference screenshot. This project focuses on the visual layout only. It uses static sample data and does not include a backend, database, authentication, or real admin actions.
+A beginner-friendly React recreation of the Hailerz admin dashboard screenshot. This is a static UI exercise using sample data only.
 
 ## Technologies
+- React: reusable interface components
+- Vite: local development server and build tool
+- CSS: layout, colours, spacing and responsive design
 
-- React — builds the page from reusable components.
-- Vite — runs the development server and builds the project.
-- CSS — controls layout, colours, spacing, and responsive behaviour.
-- Lucide React — provides the dashboard icons.
+No database, backend, login system or real admin actions are included.
 
-## Run the project
-
-You need Node.js and npm installed.
+## Run locally
+Open this folder in VS Code, then run:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open the local URL printed in your terminal (usually `http://localhost:5173`).
+Open the localhost URL printed in the terminal (usually http://localhost:5173).
 
-To make a production build:
+To create a production build, run `npm run build`.
 
-```bash
-npm run build
-```
+## Main files
+- `index.html`: contains the root element where React is displayed.
+- `src/main.jsx`: starts React and loads the app.
+- `src/App.jsx`: contains the dashboard sections and sample data.
+- `src/styles.css`: controls the visual design and responsive layout.
 
-## Project structure
+## Concepts to explain during marking
+- **Components:** smaller reusable parts of the page.
+- **Props:** information passed from a parent component to a child component.
+- **State:** `useState` remembers whether the mobile sidebar is open.
+- **map():** loops through arrays to display navigation items and dashboard cards.
+- **CSS Grid and Flexbox:** arrange the page sections.
+- **Media queries:** adjust the layout for smaller screens.
 
-```text
-hailerz-admin-dashboard-ui/
-├── index.html
-├── package.json
-├── README.md
-└── src/
-    ├── App.jsx
-    ├── main.jsx
-    ├── styles.css
-    ├── data/
-    │   └── dashboardData.js
-    └── components/
-        ├── AttentionCard.jsx
-        ├── Logo.jsx
-        ├── Sidebar.jsx
-        ├── StatCard.jsx
-        ├── Topbar.jsx
-        └── WelcomeCard.jsx
-```
-
-## How the code works (simple explanation)
-
-1. `main.jsx` starts React and loads the main `App` component.
-2. `App.jsx` arranges the sidebar, top bar, welcome panel, attention panel, statistic cards, and footer.
-3. Each file in `components/` is one part of the dashboard. This makes the code easier to read and change.
-4. `dashboardData.js` stores the menu labels, attention messages, and sample statistic values. The components display that data using `.map()`.
-5. `styles.css` contains the visual design and mobile layout rules.
-
-## Useful concepts to explain during marking
-
-- **Component:** a reusable piece of the interface, such as `Sidebar` or `StatCard`.
-- **Props:** information passed from a parent component to a child. For example, `App` passes a `stat` object to `StatCard`.
-- **State:** `App` uses `useState` to remember whether the mobile sidebar is open.
-- **Mapping data:** `.map()` repeats a component for each item in an array, such as each statistic card.
-- **Responsive design:** CSS media queries adjust the layout for smaller screens.
-
-## Scope
-
-This is a static UI replica. Navigation and dashboard actions are visual placeholders, not connected to real services.
+## Troubleshooting a blank page
+1. Make sure the terminal is in the folder that contains this package.json.
+2. Run `npm install` after downloading or cloning the project.
+3. Start the app using `npm run dev`; do not open index.html directly.
+4. If the page remains blank, check the terminal and browser Console for the first red error.
